@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# datasets, runs and checkpoints stay local
+data/
+runs/
+*.pt
+*.pth
