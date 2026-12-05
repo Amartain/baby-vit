@@ -7,11 +7,6 @@ The model follows Dosovitskiy et al., *An Image is Worth 16x16 Words: Transforme
 are written by hand: no `nn.MultiheadAttention`, `nn.Transformer` or ready-made ViT models. PyTorch's autograd and
 basic layers (`nn.Linear`, `nn.LayerNorm`) are used.
 
-## Plan
-
-1. Train on MNIST, to check that the pipeline works end to end.
-2. Train on CIFAR-10, the usual benchmark for small ViTs trained from scratch.
-
 ## Setup
 
 Needs Python 3.12 and [uv](https://docs.astral.sh/uv/).
